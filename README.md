@@ -1,5 +1,11 @@
 # Static Agent Verification Experiment
 
+**Research prototype** · Static analysis of a restricted Python subset
+
+**Verification:** Adversarial fixtures and scoped baseline comparisons · [GitHub Actions](https://github.com/MonikaDvorackova/static-agent-verification-experiment/actions)
+
+[Research engineering portfolio](https://github.com/MonikaDvorackova)
+
 Experimental research prototype, **not a production security product**. Independent of AIGov. It parses a small Python subset with `ast`, lowers statements into a location/effect-bearing IR, explores branches and local function calls, and checks P1 unvalidated LLM data at privileged sinks, P2 sensitive data at unauthorized external sinks, and P3 actions without a payload-bound authorization boundary. It never invokes an LLM or analyzed code.
 
 ```bash
